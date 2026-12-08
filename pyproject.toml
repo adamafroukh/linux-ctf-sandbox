@@ -1,0 +1,18 @@
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "linux-ctf-sandbox"
+version = "0.1.0"
+description = "Interactive 15-level Linux CLI CTF sandbox for Ubuntu/Linux terminals"
+readme = "README.md"
+requires-python = ">=3.9"
+dependencies = []
+
+[project.scripts]
+ctf-sandbox = "ctf_sandbox.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["."]
+include = ["ctf_sandbox*"]
