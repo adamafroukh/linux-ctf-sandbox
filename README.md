@@ -31,8 +31,9 @@ It builds solid terminal skills through practical, interactive challenges—rang
 
 1. **Clone the repository:**
    ```bash
-   git clone [https://github.com/adamafroukh/linux-ctf-sandbox.git](https://github.com/adamafroukh/linux-ctf-sandbox.git)
-   cd linux-ctf-sandbox
+    git clone https://github.com/adamafroukh/linux-ctf-sandbox.git
+    cd linux-ctf-sandbox
+
    ```
 
 2. **Make the entry script executable:**
